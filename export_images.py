@@ -11,7 +11,7 @@ BDIR = os.path.join(GAME, 'infalsus_Data', 'StreamingAssets', 'aa', 'StandaloneW
 OUT_IMAGES = os.path.join(HERE, 'output', 'images')
 OUT_SPRITES = os.path.join(HERE, 'output', 'sprites')
 
-SAFE_CHARS = set('._+() &!-') | {chr(39)}
+SAFE_CHARS = set('._+() &!-~') | {chr(39)}
 
 
 def _seg_ok(seg):

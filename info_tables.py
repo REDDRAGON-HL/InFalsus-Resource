@@ -118,7 +118,10 @@ def export_songs(tables):
                 'difficulty': DIFFICULTY_NAMES.get(c['Difficulty'], c['Difficulty']),
                 'rating': c['Rating'],
                 'levelIndicator': c['LevelSectionIndicator'],
-                'chartDesigner': c['DisplayChartDesigner'],
+                'chartDesigner': ' + '.join(
+                    c.get('DisplayChartDesigners')
+                    or ([c['DisplayChartDesigner']]
+                        if 'DisplayChartDesigner' in c else [])),
                 'jacketDesigner': c['DisplayJacketDesigner'],
                 'available': bool(c['Available']),
             })
