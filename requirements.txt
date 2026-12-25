@@ -1,2 +1,2 @@
-UnityPy>=1.2.0
+UnityPy>=1.25.4
 Pillow>=8.0
